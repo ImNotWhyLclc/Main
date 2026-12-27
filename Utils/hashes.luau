@@ -1,5 +1,4 @@
-client = {
-}
+local client = {}
 
 client.getBankDynamiteKey = function()
     return "jlkfmdqs"
@@ -17,6 +16,8 @@ client.getArrestBeginKey = function()
     return "zvzijm2j"
 end
 
-client.getArrestEndKey = function() 
+client.getArrestEndKey = function()
     return "mj0g2v0s"
 end
+
+return client
