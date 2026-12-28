@@ -1,15 +1,15 @@
 local client = {}
 
 client.getBankDynamiteKey = function()
-    return "jlkfmdqs"
+    return "ncwqs1i3"
 end
 
 client.getEquippedItemKey = function()
-    return "uzfo22y0"
+    return "ef6ykb6t"
 end
 
 client.getUnEquippedItemKey = function()
-    return "k98jtcl1"
+    return "ytjm122q"
 end
 
 client.getArrestBeginKey = function()
@@ -17,7 +17,7 @@ client.getArrestBeginKey = function()
 end
 
 client.getArrestEndKey = function()
-    return "mj0g2v0s"
+    return "keikvwrd"
 end
 
 return client
