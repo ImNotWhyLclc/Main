@@ -13,11 +13,11 @@ client.getUnEquippedItemKey = function()
 end
 
 client.getArrestBeginKey = function()
-    return "zvzijm2j"
+    return "keikvwrd"
 end
 
 client.getArrestEndKey = function()
-    return "keikvwrd"
+    return "u0dnsriv"
 end
 
 return client
